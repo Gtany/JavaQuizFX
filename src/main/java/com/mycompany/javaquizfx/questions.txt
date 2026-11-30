@@ -1,0 +1,15 @@
+¿Qué palabra clave se usa para crear una clase en Java?|class|object|create|new|1
+¿Qué tipo de dato almacena números enteros?|double|float|int|char|3
+¿Cuál es el método principal de Java?|start()|run()|main()|init()|3
+¿Qué palabra clave se usa para heredar una clase?|implements|extends|inherits|super|2
+¿Cómo se declara una constante en Java?|static|final|const|fixed|2
+¿Qué estructura repite código mientras se cumpla una condición?|if|switch|for|while|4
+¿Qué palabra clave crea un objeto nuevo?|create|make|new|build|3
+¿Cómo se llama el constructor por defecto?|el que tiene parámetros|el que devuelve valor|el que tiene el mismo nombre que la clase sin parámetros|el método main|3
+¿Qué es la encapsulación?|herencia entre clases|ocultar atributos y acceder con getters/setters|crear interfaces|lanzar excepciones|2
+¿Qué colección NO permite duplicados?|ArrayList|LinkedList|HashMap|HashSet|4
+¿Qué hace el método toString()?|elimina el objeto|convierte el objeto a texto|copia el objeto|compara objetos|2
+¿Qué excepción se lanza al dividir por cero?|NullPointerException|IOException|ArithmeticException|ClassCastException|3
+¿Qué tamaño tiene un array declarado como int[] arr = new int[5]?|4|6|5|0|3
+¿Qué significa POO?|Programación Orientada a Objetos|Proceso Orientado a Operaciones|Programa de Objetos Ordenados|Protocolo de Objetos y Operaciones|1
+¿Qué hace la palabra clave super?|crea un objeto nuevo|accede a la clase padre|define una interfaz|lanza una excepción|2
