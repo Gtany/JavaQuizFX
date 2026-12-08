@@ -132,6 +132,9 @@ public class App extends Application {
         scoreLabel = new Label("Score: 0");
         scoreLabel.getStyleClass().add("progress-label");
         
+        resultLabel = new Label();
+        resultLabel.setWrapText(true);
+        
         questionLabel = new Label();
         questionLabel.setWrapText(true);
         questionLabel.setMaxWidth(400);
